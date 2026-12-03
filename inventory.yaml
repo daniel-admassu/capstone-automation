@@ -1,0 +1,9 @@
+devices:
+  - name: HQ-R1
+    host: 10.1.99.1
+    device_type: cisco_ios
+    role: router
+  - name: HQ-SW1
+    host: 10.1.99.2
+    device_type: cisco_ios
+    role: switch
